@@ -1,20 +1,18 @@
 class Solution {
 public:
     int lengthOfLongestSubstring(string s) {
-        unordered_set<char> st;
-
+        unordered_map<char, int> mp;
         int left = 0, count = 0;
 
-        for (int right = 0; right < s.size(); right++) {
+        for (int i = 0; i < s.size(); i++) {
 
-            while (st.find(s[right]) != st.end()) {
-                st.erase(s[left]);
-                left++;
+            if (mp.find(s[i]) != mp.end()) {
+                left = max(left, mp[s[i]] + 1);
             }
 
-            st.insert(s[right]);
+            mp[s[i]] = i;
 
-            count = max(count, (int)st.size());
+            count = max(count, i - left + 1);
         }
 
         return count;
