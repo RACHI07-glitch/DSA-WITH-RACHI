@@ -39,4 +39,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Math
+|  |
+| ------- |
+| [0029-divide-two-integers](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0029-divide-two-integers) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0029-divide-two-integers](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0029-divide-two-integers) |
 <!---LeetCode Topics End-->
