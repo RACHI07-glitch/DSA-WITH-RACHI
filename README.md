@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0067-add-binary](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0067-add-binary) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sliding Window
 |  |
@@ -43,8 +44,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0029-divide-two-integers) |
+| [0067-add-binary](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0067-add-binary) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0029-divide-two-integers) |
+| [0067-add-binary](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0067-add-binary) |
+## Simulation
+|  |
+| ------- |
+| [0067-add-binary](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0067-add-binary) |
 <!---LeetCode Topics End-->
