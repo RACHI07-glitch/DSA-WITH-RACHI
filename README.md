@@ -45,13 +45,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0029-divide-two-integers](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0029-divide-two-integers) |
 | [0067-add-binary](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0067-add-binary) |
+| [0231-power-of-two](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0231-power-of-two) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0029-divide-two-integers) |
 | [0067-add-binary](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0067-add-binary) |
+| [0231-power-of-two](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0231-power-of-two) |
 ## Simulation
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0067-add-binary) |
+## Recursion
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
