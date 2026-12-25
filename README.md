@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0088-merge-sorted-array) |
+| [0217-contains-duplicate](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0217-contains-duplicate) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/2799-count-complete-subarrays-in-an-array) |
 ## Two Pointers
 |  |
@@ -14,11 +15,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0088-merge-sorted-array) |
+| [0217-contains-duplicate](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0217-contains-duplicate) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Hash Table
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0217-contains-duplicate](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0217-contains-duplicate) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/2799-count-complete-subarrays-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String
