@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0067-add-binary](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0067-add-binary) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0342-power-of-four) |
+| [3894-traffic-signal-color](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -66,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0067-add-binary) |
 | [3842-toggle-light-bulbs](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
