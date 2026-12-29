@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0039-combination-sum](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0039-combination-sum) |
 | [0088-merge-sorted-array](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0219-contains-duplicate-ii) |
@@ -78,4 +79,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0342-power-of-four) |
+## Backtracking
+|  |
+| ------- |
+| [0039-combination-sum](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0039-combination-sum) |
 <!---LeetCode Topics End-->
