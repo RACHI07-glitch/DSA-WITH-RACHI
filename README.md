@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0219-contains-duplicate-ii) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2085-count-common-words-with-one-occurrence](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/2799-count-complete-subarrays-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0219-contains-duplicate-ii) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2085-count-common-words-with-one-occurrence](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/2799-count-complete-subarrays-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/3842-toggle-light-bulbs) |
@@ -38,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0067-add-binary](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0067-add-binary) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2085-count-common-words-with-one-occurrence](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/2085-count-common-words-with-one-occurrence) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
@@ -54,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2085-count-common-words-with-one-occurrence](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/2085-count-common-words-with-one-occurrence) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Math
 |  |
