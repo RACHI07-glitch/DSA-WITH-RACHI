@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0219-contains-duplicate-ii) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/2085-count-common-words-with-one-occurrence) |
+| [2363-merge-similar-items](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/2363-merge-similar-items) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/2799-count-complete-subarrays-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0088-merge-sorted-array](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0217-contains-duplicate) |
+| [2363-merge-similar-items](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/2363-merge-similar-items) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
@@ -31,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0219-contains-duplicate-ii) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/2085-count-common-words-with-one-occurrence) |
+| [2363-merge-similar-items](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/2363-merge-similar-items) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/2799-count-complete-subarrays-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/3842-toggle-light-bulbs) |
@@ -91,4 +94,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0039-combination-sum) |
+## Ordered Set
+|  |
+| ------- |
+| [2363-merge-similar-items](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/2363-merge-similar-items) |
 <!---LeetCode Topics End-->
