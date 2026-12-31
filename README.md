@@ -11,12 +11,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2053-kth-distinct-string-in-an-array](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2363-merge-similar-items](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/2363-merge-similar-items) |
+| [2570-merge-two-2d-arrays-by-summing-values](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/2799-count-complete-subarrays-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0088-merge-sorted-array) |
+| [2570-merge-two-2d-arrays-by-summing-values](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 ## Sorting
 |  |
 | ------- |
@@ -34,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2053-kth-distinct-string-in-an-array](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2363-merge-similar-items](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/2363-merge-similar-items) |
+| [2570-merge-two-2d-arrays-by-summing-values](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/2799-count-complete-subarrays-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/3842-toggle-light-bulbs) |
