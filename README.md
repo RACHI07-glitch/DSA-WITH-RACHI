@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0219-contains-duplicate-ii) |
+| [0322-coin-change](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0322-coin-change) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2363-merge-similar-items](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/2363-merge-similar-items) |
@@ -101,4 +102,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2363-merge-similar-items](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/2363-merge-similar-items) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0322-coin-change) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0322-coin-change) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/RACHI07-glitch/DSA-WITH-RACHI/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
